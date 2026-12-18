@@ -1,0 +1,89 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    text-decoration: none;
+}
+
+h1 {
+    font-size: 70px;
+    text-align: center;
+    color: #273f48;
+    background-color: #F5ECE0;
+    /* background-color:#ebc462; */
+    padding: 20px;
+
+}
+
+#navigation {   
+    display: flex;
+    flex-direction: row;
+    justify-content: end;
+    text-align: end;
+    font-size: 30px;
+    padding: 20px 10px 30px 0px;
+    /* background-color: #F4F1DE; */
+    background-color: #acaba4;
+}
+
+a {
+    margin-right: 30px;
+    color: #264653;
+}
+
+#Tuna {
+    color: #273f48;
+}
+
+button {
+    font-size: 30px;
+    padding: 20px 30px 20px 30px;
+    border: 1px solid black;
+    border-radius: 20px;
+}
+
+#total, #add, #consumption, #history {
+    font-size: 40px;
+    /* background-color: #2A9D8F; */
+    background-color: #6b938e;
+    padding: 100px 0px 0px 110px;
+    margin-top: 50px;
+}
+
+#AI {
+    grid-column-start: 2;
+    grid-column-end: 4;
+    font-size: 40px;
+    background-color: #6b938e;
+    padding: 100px 0px 0px 400px;
+    margin-top: 50px;
+}
+
+.flex {
+    display: grid;
+    grid-template-columns: repeat(4, 500px);
+    grid-template-rows: repeat(2, 350px);
+    grid-gap: 20px 20px;
+    justify-content: space-around;
+    align-content: space-around;
+}
+
+
+.body {
+    padding : 0px 0px 156px 0px;
+    /* background-color: #F4F1DE; */
+    background-color: #dbdbdb;
+
+}
+
+h4 {
+    display: inline;
+}
+
+footer {
+    text-align: center;
+    margin-top: 0px;
+    font-size: 30px;
+    color: #273f48;
+    background-color: #F5ECE0;
+    padding: 30px;
+}
