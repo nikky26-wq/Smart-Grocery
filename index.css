@@ -20,18 +20,13 @@ h1 {
     text-align: end;
     font-size:18px;
     padding: 10px 5px 10px 0px;
-    /* background-color: #F4F1DE; */
     background-color: #c3c3c1;
 }
 
 a {
     margin-right: 20px;
-    color: #264653;
-}
-
-/* #Tuna {
     color: #273f48;
-} */
+}
 
 button {
     font-size: 15px;
@@ -40,11 +35,31 @@ button {
     border-radius: 10px;
 }
 
-#total, #add, #consumption, #history {
+#total {
     font-size: 15px;
-    /* background-color: #2A9D8F; */
     background-color: #6b938e;
-    padding: 50px 0px 0px 50px;
+    padding: 60px 0px 0px 50px;
+    margin-top: 40px;
+}
+
+#add {
+    font-size: 15px;
+    background-color: #6b938e;
+    padding: 60px 0px 0px 60px;
+    margin-top: 40px;
+}
+
+#consumption {
+    font-size: 15px;
+    background-color: #6b938e;
+    padding: 60px 0px 0px 55px;
+    margin-top: 40px;
+}
+
+#history {
+    font-size: 15px;
+    background-color: #6b938e;
+    padding: 60px 0px 0px 75px;
     margin-top: 40px;
 }
 
@@ -53,7 +68,7 @@ button {
     grid-column-end: 4;
     font-size: 15px;
     background-color: #6b938e;
-    padding: 50px 0px 0px 180px;
+    padding: 60px 0px 0px 180px;
     margin-top: 50px;
 }
 

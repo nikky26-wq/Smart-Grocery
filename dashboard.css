@@ -25,12 +25,8 @@ h1 {
 
 a {
     margin-right: 20px;
-    color: #264653;
-}
-
-/* #Tuna {
     color: #273f48;
-} */
+}
 
 caption {
     font-size: 30px;
@@ -42,7 +38,7 @@ caption {
 }
 
 .body {
-    padding : 0px 0px 57px 0px;
+    padding : 0px 0px 33px 0px;
     background-color: #dfe1e4;
 }
 
