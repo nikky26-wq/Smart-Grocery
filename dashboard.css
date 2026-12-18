@@ -2,6 +2,7 @@
     padding: 0px;
     margin: 0px;
     text-decoration: none;
+    font-family: 'Times New Roman', Times, serif;
 }
 
 h1 {
@@ -26,6 +27,7 @@ h1 {
 a {
     margin-right: 20px;
     color: #273f48;
+    font-weight: 600;
 }
 
 caption {
