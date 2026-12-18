@@ -40,6 +40,8 @@ button {
     background-color: #6b938e;
     padding: 60px 0px 0px 50px;
     margin-top: 40px;
+    border: 2px solid #273f48;
+    border-radius: 10px;
 }
 
 #add {
@@ -47,6 +49,8 @@ button {
     background-color: #6b938e;
     padding: 60px 0px 0px 60px;
     margin-top: 40px;
+    border: 2px solid #273f48;
+    border-radius: 10px;
 }
 
 #consumption {
@@ -54,6 +58,8 @@ button {
     background-color: #6b938e;
     padding: 60px 0px 0px 55px;
     margin-top: 40px;
+    border: 2px solid #273f48;
+    border-radius: 10px;
 }
 
 #history {
@@ -61,6 +67,8 @@ button {
     background-color: #6b938e;
     padding: 60px 0px 0px 75px;
     margin-top: 40px;
+    border: 2px solid #273f48;
+    border-radius: 10px;
 }
 
 #AI {
@@ -70,6 +78,8 @@ button {
     background-color: #6b938e;
     padding: 60px 0px 0px 180px;
     margin-top: 50px;
+    border: 2px solid #273f48;
+    border-radius: 10px;
 }
 
 .flex {
@@ -100,4 +110,21 @@ footer {
     background-color: #273f48;
     color: #F5ECE0;
     padding: 10px;
+}
+
+button {
+     transition-property: all;
+     transition-duration: 1s;
+}
+
+button:hover {
+    font-size: 18px;
+    background-color: #273f48;
+    color: rgb(255, 255, 255);
+    cursor: pointer;
+
+}
+
+button:active {
+    font-size: 18px;
 }
