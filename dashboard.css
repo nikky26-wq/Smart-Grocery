@@ -1,0 +1,71 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    text-decoration: none;
+}
+
+h1 {
+    font-size: 25px;
+    text-align: center;
+    color: #273f48;
+    background-color: #F5ECE0;
+    padding: 10px;
+
+}
+
+#navigation {   
+    display: flex;
+    flex-direction: row;
+    justify-content: end;
+    text-align: end;
+    font-size:18px;
+    padding: 10px 5px 10px 0px;
+    background-color: #acaba4;
+}
+
+a {
+    margin-right: 20px;
+    color: #264653;
+}
+
+#Tuna {
+    color: #273f48;
+}
+
+caption {
+    font-size: 30px;
+    font-weight: 600;
+    color: #444078;
+    background-color: #d9d7d5;
+    margin: 20px 0px 20px 0px;
+    border: 2px solid #697a81;
+}
+
+.body {
+    padding : 0px 0px 59px 0px;
+    background-color: #dfe1e4;
+}
+
+table {
+    width: 90%;
+    text-align: center;
+    padding: 10px 10px 10px 10px;
+    margin: 0px 0px 0px 50px;
+}
+
+input {
+    background-color: #dfe1e4;
+}
+
+h4 {
+    display: inline;
+}
+
+footer {
+    text-align: center;
+    margin-top: 0px;
+    font-size: 20px;
+    color: #273f48;
+    background-color: #F5ECE0;
+    padding: 10px;
+}
