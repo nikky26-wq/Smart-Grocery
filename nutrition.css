@@ -1,0 +1,51 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    text-decoration: none;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+h1 {
+    font-size: 28px;
+    text-align: center;
+    background-color: #273f48;
+    color: #F5ECE0;
+    padding: 10px;
+
+}
+
+#navigation {   
+    display: flex;
+    flex-direction: row;
+    justify-content: end;
+    text-align: end;
+    font-size:18px;
+    padding: 10px 5px 10px 0px;
+    background-color: #e9d8c3;
+}
+
+a {
+    margin-right: 20px;
+    color: #273f48;
+    font-weight: 600;
+}
+
+body {
+    background-color: #dbdbdb;
+    background-image: url(Pastel\ Grocery\ Doodle\ Border.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+h4 {
+    display: inline;
+}
+
+footer {
+    text-align: center;
+    margin-top: 452px;
+    font-size: 20px;
+    background-color: #273f48;
+    color: #F5ECE0;
+    padding: 10px;
+}
